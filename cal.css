@@ -1,0 +1,18 @@
+#note:not(:empty){margin:2cqw auto;padding:1cqw 3cqw;background:#3b0d60dd;color:#fff;border-radius:2cqw}
+#s7{background:#4a1a70}#hero,#royal{position:relative}
+#savet{position:absolute;left:0;right:0;top:47.5%;font:11cqw/1.2 'Great Vibes',cursive;color:#ffd86a;text-shadow:0 .4cqw .6cqw #3b0d60,0 0 2cqw #3b0d60,0 0 5cqw #3b0d60}
+.calbox{position:absolute;left:18%;width:65%;top:55%;height:28%;pointer-events:none}
+#grid{position:absolute;inset:0;color:#8a5a1c;font:700 4.4cqw 'Cormorant Garamond',Georgia,serif}#grid span{position:absolute;transform:translate(-50%,-50%);line-height:1}
+#grid .heart{position:absolute;width:9.5cqw;height:9.1cqw;overflow:visible}#grid .heart path{fill:#f9c4deaa;stroke:#d4568f;stroke-width:7}
+#wcount{position:absolute;left:22%;right:22%;top:89.7%;height:4.4%;transform:translateY(-50%)}#wcount>div{display:flex;height:100%;align-items:center}
+#wcount span{flex:1;font:700 2.1cqw/1 'Cormorant Garamond',serif;color:#7a4a12}#wcount span+span{border-left:.3cqw solid #c9a35a}#wcount b{display:block;font-size:5.4cqw;color:#a8741d;font-variant-numeric:tabular-nums}
+#wsave{position:absolute;left:0;right:0;bottom:.6%}#ics{display:inline-flex;align-items:center;gap:2cqw;font-size:4.2cqw;padding:1.4cqw 5cqw}
+.foot{padding:5cqw 4cqw 10cqw;background:#4a1a70;display:flex;flex-direction:column;align-items:center;gap:4cqw}
+#gcal{padding:1cqw 4cqw;border-radius:99px;background:#3b0d60;color:#ffe9a8;font:700 3.6cqw 'Cormorant Garamond',serif}
+#royal{padding-bottom:1cqw;gap:2cqw}
+/* calendar lifted to the middle of the screen */
+#savet{top:29.5%}.calbox{top:37%}#wcount{top:71.8%}#wsave{bottom:auto;top:78%}
+/* the palace repeats wherever a screen runs longer than one picture */
+#royal{background:url(court-sky.jpg) center top/100% auto no-repeat,url(court.jpg) center top/100% auto repeat-y}
+.foot{background:url(court.jpg) center top/100% auto repeat-y}
+#s7{background:url(court.jpg) center top/100% auto repeat-y}

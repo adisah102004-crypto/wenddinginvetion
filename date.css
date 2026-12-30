@@ -1,0 +1,20 @@
+#st{overflow:clip}
+#rib{position:absolute;inset:0;z-index:0;pointer-events:none}
+#st #bow{left:37%;top:39%;width:26%;height:17%;z-index:2;touch-action:none;cursor:grab;border-radius:50%}
+.couple{position:absolute;left:18%;right:20%;top:34%;bottom:9%;pointer-events:none}
+#hero{position:relative}
+.finger{transform-origin:33px 50px;animation:rub .5s ease-in-out infinite alternate}
+.spark{animation:twinkle .9s ease-in-out infinite alternate;transform-origin:25px 12px}
+.hand{width:9cqw;height:11.25cqw;overflow:visible;filter:drop-shadow(0 1cqw 1cqw #2d0a4d88);animation:sway 2.4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:translateX(-4cqw)}50%{transform:translateX(4cqw)}}@keyframes rub{from{transform:rotate(-9deg)}to{transform:rotate(7deg)}}@keyframes twinkle{from{opacity:.25;transform:scale(.7)}to{opacity:1;transform:scale(1.15)}}
+/* each supplied picture is a full page that scrolls with the content */
+#after{position:relative;text-align:center}#after[hidden]{display:none}
+.full{position:relative;width:100cqw;aspect-ratio:756/1344}.full>.page-img{position:absolute;inset:0;width:100%;height:100%}
+.arch .under,.arch #scratch{position:absolute;inset:auto;left:19.31%;top:24.85%;width:61.64%;height:58.04%}
+.arch #scratch{z-index:1;pointer-events:auto;touch-action:none;cursor:pointer;transition:opacity .9s}
+.arch .frame{position:absolute;left:11.905%;top:19.94%;width:76.72%;height:68.15%;z-index:2;pointer-events:none}
+.touch{position:absolute;left:0;right:0;top:54%;z-index:3;display:flex;justify-content:center;pointer-events:none;transition:opacity .4s}
+#after.sealed>:not(.arch){display:none}
+.arch.alive .under{animation:breathe 4.5s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1);filter:brightness(1.04)}50%{transform:scale(1.055);filter:brightness(1.13)}}
+#gayatri{font:4.2cqw/1.8 'Tiro Devanagari Hindi',serif;color:#4a0f73;background:#fff8ffd9;border:.4cqw solid #d9a54a;border-radius:4cqw;padding:1.5cqw 3cqw;text-align:center}

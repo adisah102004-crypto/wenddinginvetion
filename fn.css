@@ -1,0 +1,71 @@
+/* wedding functions, venue and thank-you screens */
+#func{padding:12cqw 0 8cqw;background:#4a1a70 url(night.jpg) center 0/100% auto repeat-y;text-align:center}
+.ftitle,.vhead h2{font:400 7.6cqw/1.45 'Tiro Devanagari Hindi',serif;color:#ffe08a;text-shadow:0 .5cqw 1cqw #1b0433,0 0 4cqw #2d0a4d;padding:0 8cqw}
+.divider{display:flex;align-items:center;justify-content:center;gap:3cqw;margin:8cqw 0;color:#ffe08a;font-size:6cqw;text-shadow:0 0 3cqw #ffc94d}
+.divider:before,.divider:after{content:"";width:28cqw;height:.5cqw;background:linear-gradient(90deg,transparent,#f3c560,transparent)}
+.fcard{position:relative;width:92cqw;aspect-ratio:549/800;margin:0 auto;filter:drop-shadow(0 4cqw 4cqw #1b0433aa)}.scr{position:absolute;inset:0;width:100%;height:100%}
+.fcard h3{position:absolute;left:19%;right:19%;top:25.5%;font:400 5.8cqw/1.4 'Tiro Devanagari Hindi',serif;color:#6a1f8f;text-shadow:none}
+.fcard figure{position:absolute;left:23%;right:23%;top:34%;bottom:24%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqw;border:1cqw double #b9872c;border-radius:26cqw 26cqw 3cqw 3cqw;overflow:hidden;background:linear-gradient(#f3e3fb,#dcc0ee);color:#6a2597;font:3.8cqw 'Tiro Devanagari Hindi',serif;box-shadow:0 2cqw 3cqw #5a3a0a66;animation:tilt 6s ease-in-out infinite}
+.fcard figure svg{width:14cqw}.fcard figure img{width:100%;height:100%;object-fit:cover}
+@keyframes tilt{0%,100%{transform:perspective(600px) rotateY(-6deg)}50%{transform:perspective(600px) rotateY(6deg)}}
+.vhead svg{width:14cqw;filter:drop-shadow(0 0 3cqw #ffc94d)}
+.art{display:block}.hot{position:absolute;display:block;border:0;padding:0;background:none;border-radius:99px;cursor:pointer;animation:shine 2.4s ease-in-out infinite}
+@keyframes shine{50%{box-shadow:0 0 4cqw 1cqw #ffe28a99}}.hot:active{background:#3b0d6033}
+#dir{left:30.9%;top:87.4%;width:38.2%;height:5%}
+#replay{left:17.8%;top:89.5%;width:31%;height:4.6%}#share{left:51.1%;top:89.5%;width:30.8%;height:4.6%}
+.js-r .reveal{opacity:0;transform:perspective(900px) translateY(12cqw) rotateX(-18deg);transition:opacity 1.1s,transform 1.4s cubic-bezier(.2,.8,.25,1),clip-path 1.6s ease}
+.js-r .fcard.reveal{clip-path:inset(-5% -10% 100% -10%)}
+.js-r .reveal.in{opacity:1;transform:none}.js-r .fcard.reveal.in{clip-path:inset(-5% -10% -10% -10%)}
+/* square photo shown whole, with date and place beneath */
+.fcard h3{top:24.5%}.fcard figure{left:21.5%;right:21.5%;top:31.8%;bottom:auto;aspect-ratio:1;border-radius:9cqw 9cqw 2cqw 2cqw}
+.info{position:absolute;left:19%;right:19%;top:71.5%;height:8.5%;display:flex;flex-direction:column;justify-content:center;color:#4a2b12;font:700 3.5cqw/1.5 'Tiro Devanagari Hindi',serif;overflow:hidden}
+#s7.lock{overflow:hidden;touch-action:none}#veil{pointer-events:auto;touch-action:none}
+.names{position:absolute;left:19%;right:19%;top:63.9%;height:5%;display:flex;align-items:center;justify-content:center;gap:2cqw;white-space:nowrap;overflow:hidden;font:700 4.6cqw 'Tiro Devanagari Hindi',serif;color:#ffd978}.names i{font-style:normal;font-size:.9em}
+.ldate{position:absolute;left:41.5%;width:23%;top:84.1%;height:2.5%;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:3.2cqw 'Tiro Devanagari Hindi',serif;color:#fff1c8}
+/* brooch: a finger drawing it downwards, no words */
+#st #tap{position:absolute;left:0;right:0;top:46%;height:30%;margin:0;pointer-events:none;animation:none;z-index:3}
+#tap .hand{position:absolute;left:49%;top:0;width:13cqw;height:16cqw;overflow:visible;animation:drag 1.8s ease-in-out infinite;filter:drop-shadow(0 1cqw 1cqw #2d0a4d99)}
+#tap i{position:absolute;left:calc(50% - 3cqw);width:6cqw;height:6cqw;border:solid #fff0b0;border-width:0 1.4cqw 1.4cqw 0;transform:rotate(45deg);filter:drop-shadow(0 0 1.5cqw #6b1f99);animation:chev 1.5s infinite}
+#tap i:nth-of-type(1){top:66%}#tap i:nth-of-type(2){top:75%;animation-delay:.2s}#tap i:nth-of-type(3){top:84%;animation-delay:.4s}
+@keyframes drag{0%{transform:translateY(0);opacity:0}15%{opacity:1}75%{transform:translateY(20cqw);opacity:1}100%{transform:translateY(22cqw);opacity:0}}@keyframes chev{0%,100%{opacity:.2}50%{opacity:1}}
+/* wedding scroll opened by its cord */
+.vwrap{position:relative;width:92cqw;margin:0 auto}.vwrap .fcard{width:100%}
+#rod2{position:absolute;left:0;top:0;width:100%;clip-path:inset(0 0 91.5% 0);pointer-events:none}
+#dori{position:absolute;left:50%;transform:translateX(-50%);z-index:2;background:none;border:0;display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:grab;padding:0 8cqw 2cqw;animation:hang 2.4s ease-in-out infinite;transform-origin:50% 0}
+#dori svg{width:14cqw;height:35cqw}#dori b{color:#fff0b0;font-size:8cqw;line-height:.8;text-shadow:0 0 2cqw #6b1f99;animation:chev 1.2s infinite}
+#dori span{font:5cqw/1.6 'Tiro Devanagari Hindi',serif;color:#ffe08a;background:#3b0d60e6;border:.4cqw solid #e5b45a;border-radius:99px;padding:0 5cqw;margin-top:2cqw;white-space:nowrap}
+@keyframes hang{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+/* no scroll bar; nothing past the wedding scroll until its cord is pulled */
+#s7{scrollbar-width:none}#s7::-webkit-scrollbar{display:none}
+#after.tied #func>.vwrap~*,#after.tied>#func~section{display:none}
+#st canvas.life{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#st #royal>canvas.life{height:177.78cqw;z-index:-1}
+#func{position:relative;z-index:0}#st #func>canvas.night{position:absolute;left:0;width:100%;z-index:-1;pointer-events:none}
+/* light and water behind the chandelier screen */
+#royal{z-index:0}
+#dori img{width:13cqw;height:auto;display:block;pointer-events:none;filter:drop-shadow(0 2cqw 2cqw #1b0433aa)}
+#st canvas.breeze{position:absolute;left:6.667%;top:23.75%;width:86.667%;height:38.25%;z-index:0;pointer-events:none}
+/* the car drives its road and the plane flies its stretch */
+.ride{position:absolute;pointer-events:none;translate:-50% -50%;left:35.7%;top:55.8%;width:10.67%}
+#plane{left:56.6%;top:44.2%;width:8.8%}
+#car{animation:drive 7s linear infinite}#plane{animation:fly 8s linear infinite}
+@keyframes drive{0%{left:41.5%;top:53.6%;scale:.85;opacity:0}12%{opacity:1}85%{opacity:1}100%{left:25.8%;top:60.4%;scale:1.12;opacity:0}}
+@keyframes fly{0%{left:45%;top:46%;scale:1.1;opacity:0;rotate:-14deg}12%{opacity:1}85%{opacity:1}100%{left:70%;top:37.5%;scale:.6;opacity:0;rotate:-14deg}}
+@media(prefers-reduced-motion:reduce){#car,#plane{animation:none}}
+#addr{position:absolute;left:30%;right:30%;top:81.1%;height:4.4%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff3d6;font:600 2.9cqw/1.55 'Cormorant Garamond',Georgia,serif;white-space:nowrap}
+#swing{position:relative}
+.info{left:18%;right:18%;top:71%;height:10%;font-size:2.9cqw;line-height:1.4}
+#after.waiting>#wed~section{display:none}
+#st .fireworks{position:absolute;left:0;top:0;width:100%;height:38%;z-index:0;pointer-events:none}
+#sound{position:absolute;right:2cqw;top:2cqw;z-index:12;width:10cqw;height:10cqw;border-radius:50%;border:.3cqw solid #e5b45a;background:#3b0d60cc;font-size:4.6cqw}
+#sound[hidden]{display:none}
+/* countdown in black */
+#wcount span,#wcount b{color:#000}
+/* bigger function cards, photos and lettering */
+.fcard,.vwrap{width:100cqw}.vwrap .fcard{width:100%}
+.fcard h3{left:17%;right:17%;top:22.6%;font-size:6.6cqw}
+.fcard figure{left:19.5%;right:19.5%;top:29.4%}
+.info{left:17%;right:17%;top:71.6%;height:10%;font-size:3.5cqw;line-height:1.3}
+/* keep a slice of each card detectable so it always opens; link on its own line */
+.js-r .fcard.reveal{clip-path:inset(-5% -10% 85% -10%)}.js-r .fcard.reveal.in{clip-path:inset(-5% -10% -10% -10%)}
+#wsave #gcal{display:table;margin:2cqw auto 0}
